@@ -1,6 +1,6 @@
 # Welcome to my GitHub profile — I'm Sanyukta Tuti
 
-I’m an **AI Researcher and Machine Learning Engineer** with an M.S. in Computer Science from **NYU**, currently a **Generative AI Engineer at Pandita AI**, where I help build in-house LLMs and agentic systems that turn language into structured, verifiable outputs — mathematical diagrams, UML, enterprise architecture, and operational workflows.
+I’m an **AI Researcher and Machine Learning Engineer** with an M.S. in Computer Science from **NYU**, currently a **Generative AI Engineer at Pandita AI**, where I help build in-house LLMs and agentic systems that turn language into structured, verifiable outputs: mathematical diagrams, UML, enterprise architecture, and operational workflows.
 
 My work spans **LLM fine-tuning, RAG, agentic orchestration, and evaluation**, alongside research in **robotics (SLAM / visual navigation)** and **multimodal imitation learning** through NYU's Vertically Integrated Projects program. Previously at **Cisco**, I built production ML systems for network forecasting, incident intelligence, and compliance automation.
 
@@ -55,7 +55,7 @@ I like difficult problems, clean systems, and AI whose intelligence shows up in 
 
 ## Research Publications
 - **[Math-Vision Diagrams: A Comprehensive Benchmark for Evaluating LLM Mathematical Diagram Generation Capabilities](https://arxiv.org/abs/2608.08964)** — Harish Kashyap, Kiran Byadarhaly, Sriram Chakaravarthy, **Sanyukta Tuti**, Aryan Mistry. *Accepted at ICANN 2026.* Introduces a benchmark of prompt–image pairs for evaluating LLMs on generating mathematically precise diagrams, spanning spatial reasoning, mathematical reasoning, and rendering.
-- **[Beyond Fixed Vocabularies: An Annotation-Free Benchmark and Metric for LLM-Proposed Per-Problem Verification of Math Diagrams](https://openreview.net/forum?id=dgsq67F6XO)** — Shahrzad Esmat, Kiran Byadarhaly, Aryan Mistry, **Sanyukta Tuti**, Harish Kashyap. *Under review, WACV 2027 (Evaluations and Datasets Track).* Introduces MathFigBench, an annotation-free benchmark of 217 geometry problems with machine-generated diagrams, and REACH, a metric that scores diagram-verification criteria on precision, discrimination, and vacuity separately — using an LLM to propose per-problem geometric checks instead of a fixed rubric.
+- **[Beyond Fixed Vocabularies: An Annotation-Free Benchmark and Metric for LLM-Proposed Per-Problem Verification of Math Diagrams](https://openreview.net/forum?id=dgsq67F6XO)** — Shahrzad Esmat, Kiran Byadarhaly, Aryan Mistry, **Sanyukta Tuti**, Harish Kashyap. *Under review, WACV 2027 (Evaluations and Datasets Track).* Introduces MathFigBench, an annotation-free benchmark of 217 geometry problems with machine-generated diagrams, and REACH, a metric that scores diagram-verification criteria on precision, discrimination, and vacuity separately, using an LLM to propose per-problem geometric checks instead of a fixed rubric.
 
 ---
 
