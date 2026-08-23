@@ -1,10 +1,12 @@
 # Welcome to my GitHub profile — I'm Sanyukta Tuti
 
-I’m a Software Engineer and AI Researcher with a strong focus on **Machine Learning, Deep Learning, and Data Systems**.  
-My work spans **LLMs, Computer Vision, NLP, and real-time data platforms**, where I combine research-driven methods with production-grade engineering.  
+I’m an **AI Researcher and Machine Learning Engineer** with an M.S. in Computer Science from **NYU**, currently a **Generative AI Engineer at Pandita AI**, where I help build in-house LLMs and agentic systems that turn language into structured, verifiable outputs — mathematical diagrams, UML, enterprise architecture, and operational workflows.
 
-I believe in building systems that are **scalable, intelligent, and impactful**, from **LLM-powered assistants** to **autonomous navigation pipelines** and **streaming data architectures**.  
-Currently, I’m exploring the intersections of **large-scale ML, retrieval systems, and applied AI for automation and decision-making**.
+My work spans **LLM fine-tuning, RAG, agentic orchestration, and evaluation**, alongside research in **robotics (SLAM / visual navigation)** and **multimodal imitation learning** through NYU's Vertically Integrated Projects program. Previously at **Cisco**, I built production ML systems for network forecasting, incident intelligence, and compliance automation.
+
+Co-authored **Math-Vision Diagrams**, a benchmark for evaluating LLM mathematical diagram generation, accepted at **ICANN 2026** — see [Research Publications](#research-publications) below.
+
+I like difficult problems, clean systems, and AI whose intelligence shows up in what it can reliably do, not just what it promises.
 
 ---
 
@@ -25,6 +27,7 @@ Currently, I’m exploring the intersections of **large-scale ML, retrieval syst
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![ROS](https://img.shields.io/badge/ROS-22314E?style=flat-square&logo=ros&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
@@ -38,21 +41,28 @@ Currently, I’m exploring the intersections of **large-scale ML, retrieval syst
 ---
 
 ## Technical Skills
-- **Programming Languages**: Python, C++, Java, SQL, Bash  
-- **Machine Learning & Deep Learning**: PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, LightGBM  
-- **NLP**: Hugging Face Transformers, spaCy, NLTK, LLM fine-tuning (LoRA/QLoRA/PEFT), RAG, semantic search, embeddings  
-- **Computer Vision**: OpenCV, YOLOv8, Detectron2, ViT, DINOv2, CLIP, CNNs (ResNet, DenseNet, EfficientNet)  
-- **Data Engineering & Systems**: Apache Spark, Kafka, Airflow, Hadoop, MongoDB, PostgreSQL, BigQuery, Redis, Qdrant, Pinecone  
-- **Cloud & MLOps**: AWS (SageMaker, EC2, S3, Lambda), GCP, Docker, Kubernetes, MLflow, CometML, Terraform  
-- **Visualization**: Matplotlib, Plotly, Seaborn, Bokeh, Panel, Streamlit, D3.js  
-- **Specialties**: Time-Series Forecasting, Recommendation Systems, Adversarial ML, Autonomous Navigation, Generative AI, Large-Scale Data Processing  
+- **Programming Languages**: Python, C++, Java, SQL, Bash
+- **Machine Learning & Deep Learning**: PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, LightGBM
+- **NLP & LLMs**: Hugging Face Transformers, spaCy, NLTK, LLM fine-tuning (LoRA/QLoRA/PEFT), RAG, agentic orchestration, semantic search, embeddings
+- **Computer Vision**: OpenCV, YOLOv8, Detectron2, ViT, DINOv2, CLIP, CNNs (ResNet, DenseNet, EfficientNet)
+- **Robotics & Autonomous Systems**: ROS Noetic, SLAM, TurtleBot3, Gazebo, RViz, A*, DWA, MixVPR, multimodal imitation learning (ACT, ALOHA, RVT-2)
+- **Data Engineering & Systems**: Apache Spark, Kafka, Airflow, Hadoop, MongoDB, PostgreSQL, BigQuery, Redis, Qdrant, Pinecone
+- **Cloud & MLOps**: AWS (SageMaker, EC2, S3, Lambda), GCP, Docker, Kubernetes, MLflow, CometML, Terraform
+- **Visualization**: Matplotlib, Plotly, Seaborn, Bokeh, Panel, Streamlit, D3.js
+- **Specialties**: Agentic AI Systems, Time-Series Forecasting, Recommendation Systems, Adversarial ML, Autonomous Navigation, Multimodal Imitation Learning, Generative AI, Large-Scale Data Processing
+
+---
+
+## Research Publications
+- **[Math-Vision Diagrams: A Comprehensive Benchmark for Evaluating LLM Mathematical Diagram Generation Capabilities](https://arxiv.org/abs/2608.08964)** — Harish Kashyap, Kiran Byadarhaly, Sriram Chakaravarthy, **Sanyukta Tuti**, Aryan Mistry. *Accepted at ICANN 2026.* Introduces a benchmark of prompt–image pairs for evaluating LLMs on generating mathematically precise diagrams, spanning spatial reasoning, mathematical reasoning, and rendering.
+- **[Beyond Fixed Vocabularies: An Annotation-Free Benchmark and Metric for LLM-Proposed Per-Problem Verification of Math Diagrams](https://openreview.net/forum?id=dgsq67F6XO)** — Shahrzad Esmat, Kiran Byadarhaly, Aryan Mistry, **Sanyukta Tuti**, Harish Kashyap. *Under review, WACV 2027 (Evaluations and Datasets Track).* Introduces MathFigBench, an annotation-free benchmark of 217 geometry problems with machine-generated diagrams, and REACH, a metric that scores diagram-verification criteria on precision, discrimination, and vacuity separately — using an LLM to propose per-problem geometric checks instead of a fixed rubric.
 
 ---
 
 ## Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanyukta-tuti-343ba5201/)  
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/Sanyuktatuti)  
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/sanyuktatuti)  
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/sanyuktatuti)
 
 ---
 
