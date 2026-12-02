@@ -55,7 +55,6 @@ I like difficult problems, clean systems, and AI whose intelligence shows up in 
 
 ## Research Publications
 - **[Math-Vision Diagrams: A Comprehensive Benchmark for Evaluating LLM Mathematical Diagram Generation Capabilities](https://arxiv.org/abs/2608.08964)** — Harish Kashyap, Kiran Byadarhaly, Sriram Chakaravarthy, **Sanyukta Tuti**, Aryan Mistry. *Accepted at ICANN 2026.* Introduces a benchmark of prompt–image pairs for evaluating LLMs on generating mathematically precise diagrams, spanning spatial reasoning, mathematical reasoning, and rendering.
-- **[Beyond Fixed Vocabularies: An Annotation-Free Benchmark and Metric for LLM-Proposed Per-Problem Verification of Math Diagrams](https://openreview.net/forum?id=dgsq67F6XO)** — Shahrzad Esmat, Kiran Byadarhaly, Aryan Mistry, **Sanyukta Tuti**, Harish Kashyap. *Under review, WACV 2027 (Evaluations and Datasets Track).* Introduces MathFigBench, an annotation-free benchmark of 217 geometry problems with machine-generated diagrams, and REACH, a metric that scores diagram-verification criteria on precision, discrimination, and vacuity separately, using an LLM to propose per-problem geometric checks instead of a fixed rubric.
 
 ---
 
